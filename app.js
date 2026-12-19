@@ -3,29 +3,29 @@
 
   const RELEASES = {
     win: {
-      file: 'GREEk-Setup-1.2.0.exe',
-      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.2.0/GREEk-Setup-1.2.0.exe',
+      file: 'GREEk-Setup-1.3.0.exe',
+      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.0/GREEk-Setup-1.3.0.exe',
       kind: 'Установщик',
       label: 'Скачать для Windows',
       size: '97,5 МБ',
       platform: 'Windows 10/11 x64',
-      sha: 'c255e426089f0d7bada82541db6346050e770b0e57d57269e78d0807ad9ae566',
+      sha: '36b37f2cd4d37c0286c6cdc9a88c7eecd90b13e4b6436b37b667d2a3ae5bf31c',
       alt: [
-        { label: 'Портативная версия', file: 'GREEk-1.2.0-portable.exe', size: '89,8 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.2.0/GREEk-1.2.0-portable.exe' },
-        { label: 'APK для Android', file: 'GREEk-1.2.0.apk', size: '80 КБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.2.0/GREEk-1.2.0.apk' }
+        { label: 'Портативная версия', file: 'GREEk-1.3.0-portable.exe', size: '89,8 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.0/GREEk-1.3.0-portable.exe' },
+        { label: 'APK для Android', file: 'GREEk-1.3.0.apk', size: '85 КБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.0/GREEk-1.3.0.apk' }
       ]
     },
     android: {
-      file: 'GREEk-1.2.0.apk',
-      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.2.0/GREEk-1.2.0.apk',
+      file: 'GREEk-1.3.0.apk',
+      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.0/GREEk-1.3.0.apk',
       kind: 'APK-файл',
       label: 'Скачать APK для Android',
-      size: '80 КБ',
+      size: '85 КБ',
       platform: 'Android 7.0+',
-      sha: 'cda5d328c191b5023c19e93dafa66fc725895b921392fc817dc95f20a546428a',
+      sha: 'a48f900eab42eb4e54eb38eb5ec4ed95041c7eec0da145455c521b27ed626440',
       alt: [
-        { label: 'Установщик для Windows', file: 'GREEk-Setup-1.2.0.exe', size: '97,5 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.2.0/GREEk-Setup-1.2.0.exe' },
-        { label: 'Портативная версия', file: 'GREEk-1.2.0-portable.exe', size: '89,8 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.2.0/GREEk-1.2.0-portable.exe' }
+        { label: 'Установщик для Windows', file: 'GREEk-Setup-1.3.0.exe', size: '97,5 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.0/GREEk-Setup-1.3.0.exe' },
+        { label: 'Портативная версия', file: 'GREEk-1.3.0-portable.exe', size: '89,8 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.0/GREEk-1.3.0-portable.exe' }
       ]
     }
   };
@@ -126,6 +126,14 @@
       title: 'Выбор новогодних обоев',
       desc: 'В настройках обоев — карточки пяти анимированных сцен: «Снегопад», «Гирлянда», «Салют», «Северное сияние» и «Ёлочка». Клик включает сцену, повторный клик — выключает.',
       alt: 'Раздел обоев в настройках GREEk с сеткой из пяти карточек новогодних анимированных обоев.'
+    },
+    {
+      src: 'assets/screens/system.png',
+      thumb: 'assets/thumbs/system.jpg',
+      bar: 'GREEk — настройки, система',
+      title: 'Автозапуск и браузер по умолчанию',
+      desc: 'В разделе «Система» два тумблера: автозапуск GREEk при входе в Windows и назначение браузером по умолчанию для ссылок http и https. Под ними — текущий статус. На Android меню и настройки оформлены так же, как в версии для Windows: вертикальная навигация слева и разделы справа.',
+      alt: 'Раздел «Система» в настройках GREEk: тумблеры автозапуска при входе в Windows и браузера по умолчанию, статус внизу.'
     }
   ];
 
