@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GREEk — скачать браузер на Chromium для Windows и Android</title>
+  <meta name="description" content="GREEk — кастомный браузер на движке Chromium с GX-режимом для геймеров. 20 тем, свои обои, поисковики DuckDuckGo, Яндекс и Google. Скачайте установщик для Windows или APK для Android.">
+  <meta name="theme-color" content="#050806">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GREEk — браузер на Chromium с GX-режимом">
+  <meta property="og:description" content="Скачайте установщик GREEk для Windows 10/11 или APK для Android 7.0+. 20 тем, свои обои, три поисковика и игровой GX-режим.">
+  <meta property="og:image" content="assets/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/icon-64.png">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 19h16"/></symbol>
+    <symbol id="i-windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M3.5 5.2 11 4.2v7.1H3.5V5.2Zm8.5-1.1 8.5-1.2v8.4H12V4.1ZM3.5 12.7H11v7.1l-7.5-1V12.7Zm8.5 0h8.5v8.4L12 19.9v-7.2Z"/></symbol>
+    <symbol id="i-android" viewBox="0 0 24 24"><path d="M7.5 10h9a1.5 1.5 0 0 1 1.5 1.5V17a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 6 17v-5.5A1.5 1.5 0 0 1 7.5 10Z"/><path d="M8.4 9.4a3.7 3.7 0 0 1 7.2 0M8.2 6.6l1 1.2M15.8 6.6l-1 1.2M4.2 12.8v3.4M19.8 12.8v3.4M10 18.5v1.8M14 18.5v1.8M10 12.8v1.3M14 12.8v1.3"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2.3-.9 2.3-2 0-1.5-1.3-1.8-1.3-3.1 0-1 .8-1.9 1.9-1.9H17a4 4 0 0 0 4-4C21 6 17 3 12 3Z"/><circle cx="7.4" cy="11.2" r="1"/><circle cx="10" cy="7.4" r="1"/><circle cx="14.4" cy="7.4" r="1"/><circle cx="17.4" cy="11" r="1"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4.2-4.2"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="9.5" r="1.6"/><path d="m4 17 5-5 4 4 2.5-2.5L20 18"/></symbol>
+    <symbol id="i-gamepad" viewBox="0 0 24 24"><path d="M7 8h10a5 5 0 0 1 4.6 6.9l-.6 1.9a2.5 2.5 0 0 1-4.4.6L15 16H9l-1.6 1.4a2.5 2.5 0 0 1-4.4-.6l-.6-1.9A5 5 0 0 1 7 8Z"/><path d="M8 11v3M6.5 12.5h3M15.5 11.8h.01M17.5 13.5h.01"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 15a8 8 0 1 1 16 0"/><path d="m12 15 4.2-4.6"/><circle cx="12" cy="15" r="1.4"/><path d="M4 19h16"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a1 1 0 0 1 1-1h9"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m0 0-5-5m5 5-5 5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+  </svg>
+
+  <div class="bg-fx" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-in">
+      <a class="brand" href="#top" aria-label="GREEk — к началу страницы">
+        <img class="brand-icon" src="assets/icon-64.png" width="36" height="36" alt="">
+        <span class="brand-word">GREE<span class="brand-k">k</span></span>
+        <span class="brand-gx">GX</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Разделы страницы">
+        <a href="#download">Установщики</a>
+        <a href="#features">Возможности</a>
+        <a href="#screenshots">Скриншоты</a>
+        <a href="#install">Установка</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+
+      <a class="btn btn-primary btn-sm header-cta" href="#download">
+        <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>Скачать
+      </a>
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+        <svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="start" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="hero-meta">
+            <span class="version-pill">Версия 1.0.0</span>
+            <span>Chromium 142 · Electron 39 · сборка 19.12.2026</span>
+          </p>
+          <h1 id="hero-title">Твой браузер.<br><span class="grad-text">Твои правила.</span></h1>
+          <p class="lead">GREEk — кастомный браузер на движке Chromium с игровым GX-режимом. 20 тем, свои фото вместо обоев, поисковики DuckDuckGo, Яндекс и Google. Выберите платформу и заберите установщик.</p>
+
+          <div class="os-switch" role="group" aria-label="Выбор платформы">
+            <button class="os-btn" id="os-win" type="button" data-os="win" aria-pressed="true">
+              <svg class="ico" aria-hidden="true"><use href="#i-windows"/></svg>Windows
+            </button>
+            <button class="os-btn" id="os-android" type="button" data-os="android" aria-pressed="false">
+              <svg class="ico" aria-hidden="true"><use href="#i-android"/></svg>Android
+            </button>
+          </div>
+
+          <div class="dl-console" id="dl-console" data-os="win" aria-live="polite">
+            <div class="console-head">
+              <span class="console-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="console-file mono" id="dl-file">GREEk-Setup-1.0.0.exe</span>
+              <span class="console-kind" id="dl-kind">Установщик</span>
+            </div>
+
+            <a class="btn btn-primary btn-download" id="dl-primary" href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-Setup-1.0.0.exe" download="GREEk-Setup-1.0.0.exe">
+              <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>
+              <span id="dl-primary-label">Скачать для Windows</span>
+            </a>
+
+            <dl class="dl-facts">
+              <div><dt>Размер</dt><dd id="dl-size">97,4 МБ</dd></div>
+              <div><dt>Платформа</dt><dd id="dl-platform">Windows 10/11 x64</dd></div>
+              <div><dt>Версия</dt><dd>1.0.0</dd></div>
+            </dl>
+
+            <div class="sha-row">
+              <span class="sha-label">SHA-256</span>
+              <code class="sha-code" id="dl-sha" title="Контрольная сумма SHA-256">6d02a1fd8f7f4dc717b5c89c845eb47d09727aac0162d9a14522f4f68b46f6a7</code>
+              <button class="copy-btn" id="dl-copy" type="button" data-copy="6d02a1fd8f7f4dc717b5c89c845eb47d09727aac0162d9a14522f4f68b46f6a7" aria-label="Скопировать SHA-256 файла GREEk-Setup-1.0.0.exe">
+                <svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Копировать</span>
+              </button>
+            </div>
+
+            <div class="dl-alt" id="dl-alt">
+              <a class="alt-link" href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-1.0.0-portable.exe" download="GREEk-1.0.0-portable.exe"><span>Портативная версия</span><span class="alt-meta mono">GREEk-1.0.0-portable.exe · 89,6 МБ</span></a>
+              <a class="alt-link" href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-1.0.0.apk" download="GREEk-1.0.0.apk"><span>APK для Android</span><span class="alt-meta mono">GREEk-1.0.0.apk · 68 КБ</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="shot-frame hero-frame">
+            <div class="shot-bar">
+              <span class="shot-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="mono">GREEk — стартовая страница, GX-режим</span>
+            </div>
+            <img src="assets/screens/gx-start.png" width="1440" height="900" alt="Стартовая страница браузера GREEk в GX-режиме: логотип GREEk GX, поисковая строка, ярлыки сайтов, блок GX Corner и показатели RAM, CPU и FPS.">
+          </figure>
+          <div class="hero-stat stat-a" aria-hidden="true"><strong>20</strong><span>тем</span></div>
+          <div class="hero-stat stat-b" aria-hidden="true"><strong>3</strong><span>поисковика</span></div>
+          <div class="hero-stat stat-c" aria-hidden="true"><strong>142</strong><span>Chromium</span></div>
+        </div>
+      </div>
+
+      <div class="gx-tape" aria-hidden="true">
+        <div class="gx-tape-track">
+          <span>GREEk GX // GAMER MODE</span><span>20 тем</span><span>DuckDuckGo · Яндекс · Google</span><span>свои обои</span><span>турбо-режим</span><span>спящие вкладки</span><span>RAM · CPU · FPS</span>
+          <span>GREEk GX // GAMER MODE</span><span>20 тем</span><span>DuckDuckGo · Яндекс · Google</span><span>свои обои</span><span>турбо-режим</span><span>спящие вкладки</span><span>RAM · CPU · FPS</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="download" aria-labelledby="download-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="sec-num" aria-hidden="true">01</span>
+          <h2 id="download-title">Установщики</h2>
+          <p>Установщики опубликованы в GitHub Releases — скачивание идёт напрямую с GitHub.</p>
+        </header>
+
+        <div class="dl-grid">
+          <article class="dl-card is-main">
+            <div class="card-top">
+              <span class="os-tag"><svg class="ico" aria-hidden="true"><use href="#i-windows"/></svg>Windows 10/11 · x64</span>
+              <span class="badge-rec">Рекомендуем</span>
+            </div>
+            <h3>GREEk для Windows</h3>
+            <p class="card-desc">Полноценный установщик: выбор папки, ярлык на рабочем столе и в меню «Пуск», деинсталлятор. Внутри — Electron 39.8.10 с Chromium 142.0.7444.265.</p>
+            <p class="file-line mono">GREEk-Setup-1.0.0.exe <span>·</span> 97,4 МБ</p>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-Setup-1.0.0.exe" download="GREEk-Setup-1.0.0.exe">
+                <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>Скачать установщик .exe
+              </a>
+            </div>
+            <details class="hash-details">
+              <summary>SHA-256 файла</summary>
+              <div class="hash-row">
+                <code>6d02a1fd8f7f4dc717b5c89c845eb47d09727aac0162d9a14522f4f68b46f6a7</code>
+                <button class="copy-btn" type="button" data-copy="6d02a1fd8f7f4dc717b5c89c845eb47d09727aac0162d9a14522f4f68b46f6a7" aria-label="Скопировать SHA-256 установщика GREEk-Setup-1.0.0.exe"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Копировать</span></button>
+              </div>
+            </details>
+          </article>
+
+          <article class="dl-card">
+            <div class="card-top">
+              <span class="os-tag"><svg class="ico" aria-hidden="true"><use href="#i-windows"/></svg>Windows · без установки</span>
+            </div>
+            <h3>Портативная версия</h3>
+            <p class="card-desc">Один exe-файл: запускается двойным кликом, ничего не устанавливает в систему и не создаёт ярлыков.</p>
+            <p class="file-line mono">GREEk-1.0.0-portable.exe <span>·</span> 89,6 МБ</p>
+            <div class="card-actions">
+              <a class="btn btn-ghost" href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-1.0.0-portable.exe" download="GREEk-1.0.0-portable.exe">
+                <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>Скачать portable .exe
+              </a>
+            </div>
+            <details class="hash-details">
+              <summary>SHA-256 файла</summary>
+              <div class="hash-row">
+                <code>f8161c12cf289fdbb437561574a585d20060c0661800b244f4f244f4515bf5f4</code>
+                <button class="copy-btn" type="button" data-copy="f8161c12cf289fdbb437561574a585d20060c0661800b244f4f244f4515bf5f4" aria-label="Скопировать SHA-256 портативной версии GREEk-1.0.0-portable.exe"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Копировать</span></button>
+              </div>
+            </details>
+          </article>
+
+          <article class="dl-card">
+            <div class="card-top">
+              <span class="os-tag"><svg class="ico" aria-hidden="true"><use href="#i-android"/></svg>Android 7.0+</span>
+            </div>
+            <h3>GREEk для Android</h3>
+            <p class="card-desc">APK с теми же 20 темами, поисковиками, обоями и GX-режимом. Страницы рендерит системный Android WebView (Chromium).</p>
+            <p class="file-line mono">GREEk-1.0.0.apk <span>·</span> 68 КБ</p>
+            <div class="card-actions">
+              <a class="btn btn-ghost" href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-1.0.0.apk" download="GREEk-1.0.0.apk">
+                <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>Скачать .apk
+              </a>
+            </div>
+            <details class="hash-details">
+              <summary>SHA-256 файла</summary>
+              <div class="hash-row">
+                <code>021ea60e3302b16103b902f08a550a748bbe15f429f36114308546ffa45ebbd9</code>
+                <button class="copy-btn" type="button" data-copy="021ea60e3302b16103b902f08a550a748bbe15f429f36114308546ffa45ebbd9" aria-label="Скопировать SHA-256 файла GREEk-1.0.0.apk"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Копировать</span></button>
+              </div>
+            </details>
+          </article>
+        </div>
+
+        <p class="fineprint">Установщик для Windows не подписан коммерческим сертификатом, поэтому SmartScreen может попросить подтверждение. Как продолжить установку — в разделе <a href="#install">«Установка»</a>.</p>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="sec-num" aria-hidden="true">02</span>
+          <h2 id="features-title">Что внутри</h2>
+          <p>Повседневный браузер и игровая обвязка в одном окне. Настройки, история, закладки и обои хранятся локально на устройстве.</p>
+        </header>
+
+        <ul class="features">
+          <li class="feat">
+            <span class="feat-ico" aria-hidden="true"><svg class="ico"><use href="#i-chip"/></svg></span>
+            <div>
+              <h3>Движок Chromium 142</h3>
+              <p>Ядро Electron 39.8.10 (Chromium 142.0.7444.265, Node.js 22.22.1). Каждая вкладка открывается в отдельном процессе просмотра; есть загрузки, закладки, история и масштабирование страниц.</p>
+            </div>
+          </li>
+          <li class="feat">
+            <span class="feat-ico" aria-hidden="true"><svg class="ico"><use href="#i-palette"/></svg></span>
+            <div>
+              <h3>20 тем и свой акцент</h3>
+              <p>Неоновые, тёмные, светлые и классические палитры — от GREEk Neon и GX Red до Cyberpunk, Nord и Paper Light. Сверх темы: свой цвет акцента, прозрачность панелей, компактный режим и звуки интерфейса.</p>
+            </div>
+          </li>
+          <li class="feat">
+            <span class="feat-ico" aria-hidden="true"><svg class="ico"><use href="#i-search"/></svg></span>
+            <div>
+              <h3>Три поисковые системы</h3>
+              <p>DuckDuckGo, Яндекс и Google. Поисковик переключается на стартовой странице, в настройках или в меню на панели инструментов; запрос из адресной строки уходит в выбранную систему.</p>
+            </div>
+          </li>
+          <li class="feat">
+            <span class="feat-ico" aria-hidden="true"><svg class="ico"><use href="#i-image"/></svg></span>
+            <div>
+              <h3>Свои фото как обои</h3>
+              <p>JPG, PNG, WebP, GIF или BMP до 30 МБ. Размытие, затемнение и показ обоев на панелях браузера регулируются ползунками, а файл хранится локально.</p>
+            </div>
+          </li>
+          <li class="feat">
+            <span class="feat-ico" aria-hidden="true"><svg class="ico"><use href="#i-gamepad"/></svg></span>
+            <div>
+              <h3>GX-режим для геймеров</h3>
+              <p>Тёмная неоновая оболочка в духе Opera GX: боковая панель, игровой уголок GX Corner, отдельный красно-оранжевый градиент и живые виджеты RAM, CPU и FPS.</p>
+            </div>
+          </li>
+          <li class="feat">
+            <span class="feat-ico" aria-hidden="true"><svg class="ico"><use href="#i-gauge"/></svg></span>
+            <div>
+              <h3>Турбо-режим и спящие вкладки</h3>
+              <p>Турбо отключает свечение, размытие и анимации интерфейса. Неактивные вкладки через 1–30 минут выгружаются из памяти и восстанавливаются при возврате — кроме вкладок с играющим звуком.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots" aria-labelledby="screenshots-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="sec-num" aria-hidden="true">03</span>
+          <h2 id="screenshots-title">Скриншоты</h2>
+          <p>Реальные экраны собранного GREEk.exe. Нажмите на миниатюру, чтобы открыть снимок крупнее.</p>
+        </header>
+
+        <div class="gallery">
+          <figure class="shot-frame gallery-stage">
+            <div class="shot-bar">
+              <span class="shot-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="mono" id="gallery-bar">GREEk — старт, GX-режим</span>
+            </div>
+            <img id="gallery-main" src="assets/screens/gx-start.png" width="1440" height="900" alt="Стартовая страница GREEk в GX-режиме с боковой панелью, GX Corner и виджетами RAM, CPU и FPS.">
+          </figure>
+
+          <div class="gallery-side">
+            <div class="gallery-caption" aria-live="polite">
+              <span class="gallery-count mono" id="gallery-count">01 / 06</span>
+              <h3 id="gallery-title">Старт в GX-режиме</h3>
+              <p id="gallery-desc">Боковая панель, неоновая оболочка, игровой уголок GX Corner и живые показатели RAM, CPU и FPS — всё на стартовой странице.</p>
+            </div>
+            <div class="thumbs" id="thumbs" role="group" aria-label="Выбор скриншота"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="install" aria-labelledby="install-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <span class="sec-num" aria-hidden="true">04</span>
+          <h2 id="install-title">Установка</h2>
+          <p>Короткие инструкции для обеих платформ. Браузер не требует регистрации и не задаёт вопросов при первом запуске.</p>
+        </header>
+
+        <div class="install-tabs" role="tablist" aria-label="Инструкция по установке">
+          <button class="itab" id="inst-tab-win" type="button" role="tab" aria-selected="true" aria-controls="inst-panel-win" tabindex="0">
+            <svg class="ico" aria-hidden="true"><use href="#i-windows"/></svg>Windows
+          </button>
+          <button class="itab" id="inst-tab-android" type="button" role="tab" aria-selected="false" aria-controls="inst-panel-android" tabindex="-1">
+            <svg class="ico" aria-hidden="true"><use href="#i-android"/></svg>Android
+          </button>
+        </div>
+
+        <div class="inst-panel" id="inst-panel-win" role="tabpanel" aria-labelledby="inst-tab-win">
+          <ol class="steps">
+            <li>
+              <span class="step-n" aria-hidden="true">1</span>
+              <div>
+                <h3>Скачайте установщик</h3>
+                <p>Нажмите «Скачать установщик .exe» выше. Файл <code>GREEk-Setup-1.0.0.exe</code> размером 97,4 МБ сохранится в папку «Загрузки».</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-n" aria-hidden="true">2</span>
+              <div>
+                <h3>Запустите файл и подтвердите открытие</h3>
+                <p>Установщик не подписан сертификатом, поэтому SmartScreen может показать синее окно «Система Windows защитила ваш компьютер». Нажмите «Подробнее» → «Выполнить в любом случае». Если сомневаетесь — сверьте SHA-256 файла с суммой из раздела «Установщики».</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-n" aria-hidden="true">3</span>
+              <div>
+                <h3>Выберите папку и завершите установку</h3>
+                <p>Мастер установки предложит папку и создаст ярлык «GREEk» на рабочем столе и в меню «Пуск». Деинсталлятор появится в списке установленных приложений Windows.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-n" aria-hidden="true">4</span>
+              <div>
+                <h3>Запустите GREEk</h3>
+                <p>На стартовой странице выберите поисковик, тему и обои. Если не хочется ничего устанавливать, скачайте <a href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-1.0.0-portable.exe" download="GREEk-1.0.0-portable.exe">GREEk-1.0.0-portable.exe</a> — он запускается двойным кликом.</p>
+              </div>
+            </li>
+          </ol>
+          <aside class="inst-note">
+            <h3>Что понадобится</h3>
+            <ul class="check-list">
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Windows 10 или 11 (64 бита)</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Около 330 МБ на диске после установки</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Права обычного пользователя — права администратора не нужны</li>
+            </ul>
+            <p class="note-small">Установщик собран через electron-builder (NSIS). Параметры установки: папка на выбор, ярлыки на рабочем столе и в меню «Пуск», удаление через «Приложения и возможности».</p>
+          </aside>
+        </div>
+
+        <div class="inst-panel" id="inst-panel-android" role="tabpanel" aria-labelledby="inst-tab-android" hidden>
+          <ol class="steps">
+            <li>
+              <span class="step-n" aria-hidden="true">1</span>
+              <div>
+                <h3>Скачайте APK</h3>
+                <p>Файл <code>GREEk-1.0.0.apk</code> весит 68 КБ. Удобнее всего открыть этот сайт на телефоне — или скачайте APK на компьютер и перекиньте на устройство.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-n" aria-hidden="true">2</span>
+              <div>
+                <h3>Разрешите установку из этого источника</h3>
+                <p>Откройте файл на телефоне. Если Android спросит про установку из неизвестного источника, разрешите её для файлового менеджера или браузера, из которого открываете APK.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-n" aria-hidden="true">3</span>
+              <div>
+                <h3>Установите и откройте GREEk</h3>
+                <p>Приложение появится в списке программ. Движок — системный Android WebView (Chromium): на Android 7.0+ он уже встроен, при необходимости обновите его в Google Play.</p>
+              </div>
+            </li>
+          </ol>
+          <aside class="inst-note">
+            <h3>Что понадобится</h3>
+            <ul class="check-list">
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Android 7.0 (API 24) или новее</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Системный Android WebView (Chromium)</li>
+              <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Около 1 МБ на диске и доступ в интернет для сайтов</li>
+            </ul>
+            <p class="note-small">APK подписан release-ключом (схема v2), пакет <code>com.greek.browser</code>, версия 1.0.0. Разрешения: только интернет и состояние сети.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap narrow">
+        <header class="sec-head">
+          <span class="sec-num" aria-hidden="true">05</span>
+          <h2 id="faq-title">Вопросы</h2>
+          <p>Что чаще всего спрашивают об установке и устройстве GREEk.</p>
+        </header>
+
+        <div class="faq">
+          <div class="faq-item">
+            <h3 class="faq-h"><button class="faq-q" type="button" id="faq-q1" aria-expanded="false" aria-controls="faq-a1"><span>Почему Windows предупреждает при запуске установщика?</span><svg class="ico faq-ico" aria-hidden="true"><use href="#i-plus"/></svg></button></h3>
+            <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1" hidden>
+              <p>У сборки нет платного сертификата подписи кода, поэтому SmartScreen относится к ней как к малоизвестной программе. Файл можно проверить по SHA-256 из раздела «Установщики»: сумма рассчитана по тому же exe, который опубликован в GitHub Releases. Если запускать установщик не хочется, воспользуйтесь портативной версией.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-h"><button class="faq-q" type="button" id="faq-q2" aria-expanded="false" aria-controls="faq-a2"><span>Чем портативная версия отличается от установщика?</span><svg class="ico faq-ico" aria-hidden="true"><use href="#i-plus"/></svg></button></h3>
+            <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2" hidden>
+              <p>Внутри обеих версий один и тот же браузер. Установщик кладёт его в папку программы, создаёт ярлыки и деинсталлятор. Портативный exe при запуске распаковывается во временную папку и ничего не устанавливает в систему; настройки при этом всё равно сохраняются в профиле пользователя.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-h"><button class="faq-q" type="button" id="faq-q3" aria-expanded="false" aria-controls="faq-a3"><span>На каком движке работает GREEk?</span><svg class="ico faq-ico" aria-hidden="true"><use href="#i-plus"/></svg></button></h3>
+            <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3" hidden>
+              <p>Версия для Windows построена на Electron 39.8.10: Chromium 142.0.7444.265 и Node.js 22.22.1. Версия для Android — нативная Java-оболочка поверх системного Android WebView, который тоже основан на Chromium: Electron не собирает APK, поэтому движок берётся из системы.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-h"><button class="faq-q" type="button" id="faq-q4" aria-expanded="false" aria-controls="faq-a4"><span>GREEk как-то связан с Opera GX?</span><svg class="ico faq-ico" aria-hidden="true"><use href="#i-plus"/></svg></button></h3>
+            <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4" hidden>
+              <p>Нет. GX-режим — собственная реализация игрового интерфейса в духе Opera GX: тёмная оболочка, боковая панель, игровой уголок и виджеты. GREEk не использует файлы, логотипы или код Opera.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-h"><button class="faq-q" type="button" id="faq-q5" aria-expanded="false" aria-controls="faq-a5"><span>Где хранятся история, обои и настройки?</span><svg class="ico faq-ico" aria-hidden="true"><use href="#i-plus"/></svg></button></h3>
+            <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5" hidden>
+              <p>Только на вашем устройстве. В Windows — в папке данных приложения <code>%APPDATA%\GREEk</code>, включая загруженные обои. На Android — во внутреннем хранилище приложения и в изображении, выбранном через системный выбор файлов. Сам сайт-установщик ничего никуда не отправляет.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-h"><button class="faq-q" type="button" id="faq-q6" aria-expanded="false" aria-controls="faq-a6"><span>Почему APK такой маленький?</span><svg class="ico faq-ico" aria-hidden="true"><use href="#i-plus"/></svg></button></h3>
+            <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6" hidden>
+              <p>Он не несёт с собой копию Chromium: интерфейс и логика занимают около 70 КБ, а страницы рендерит системный Android WebView, который уже есть на устройстве. Поэтому APK ставится мгновенно, но на старых прошивках с устаревшим WebView сайты могут отображаться хуже — обновите WebView в Google Play.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-h"><button class="faq-q" type="button" id="faq-q7" aria-expanded="false" aria-controls="faq-a7"><span>Как проверить скачанный файл?</span><svg class="ico faq-ico" aria-hidden="true"><use href="#i-plus"/></svg></button></h3>
+            <div class="faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7" hidden>
+              <p>В разделе «Установщики» у каждого файла указан SHA-256. В Windows откройте командную строку и выполните <code>certutil -hashfile GREEk-Setup-1.0.0.exe SHA256</code> — вывод должен совпасть с суммой на странице. Для APK подойдёт любой файловый менеджер с подсчётом хешей.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="GREEk — к началу страницы">
+          <img class="brand-icon" src="assets/icon-64.png" width="36" height="36" alt="">
+          <span class="brand-word">GREE<span class="brand-k">k</span></span>
+          <span class="brand-gx">GX</span>
+        </a>
+        <p>Кастомный браузер на Chromium с GX-режимом для геймеров. Версия 1.0.0 · сборка 19.12.2026.</p>
+        <p class="footer-mono mono">Chromium 142.0.7444.265 · Electron 39.8.10</p>
+      </div>
+      <nav class="footer-col" aria-label="Разделы страницы">
+        <h3>Разделы</h3>
+        <a href="#download">Установщики</a>
+        <a href="#features">Возможности</a>
+        <a href="#screenshots">Скриншоты</a>
+        <a href="#install">Установка</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+      <div class="footer-col">
+        <h3>Файлы</h3>
+        <a href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-Setup-1.0.0.exe" download="GREEk-Setup-1.0.0.exe">GREEk-Setup-1.0.0.exe · 97,4 МБ</a>
+        <a href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-1.0.0-portable.exe" download="GREEk-1.0.0-portable.exe">GREEk-1.0.0-portable.exe · 89,6 МБ</a>
+        <a href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-1.0.0.apk" download="GREEk-1.0.0.apk">GREEk-1.0.0.apk · 68 КБ</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 GREEk. Opera GX — торговая марка Opera Norway AS; проект с ней не связан.</p>
+      <p>Сайт размещён на GitHub Pages, установщики — в GitHub Releases.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
