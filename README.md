@@ -2,24 +2,24 @@
 
 Публичная страница браузера GREEk: https://eeelololo999-cell.github.io/greekbrowser/
 
-## Что нового в 1.3.0
+## Что нового в 1.3.2
 
-- Windows: в настройках появился раздел «Система» с тумблерами автозапуска при входе в систему и назначения браузером по умолчанию для ссылок http и https.
-- Android: меню и настройки переделаны в стиле Windows — боковое меню-панель, вертикальная навигация по разделам слева и содержимое справа.
-- Сохранены 25 тем, анимированные новогодние обои, автосохранение паролей и доступ к файлам.
+- Исправлена ошибка Google «этот браузер или приложение небезопасны»: User-Agent и Client Hints выглядят как обычный Chrome 142, navigator.userAgentData возвращает бренд Google Chrome.
+- Поддержка JavaScript: localStorage, fetch, клики, всплывающие окна; в Android включены JS-диалоги alert/confirm/prompt и очищен User-Agent WebView.
+- Сохранены 25 тем, анимированные новогодние обои, автосохранение паролей, доступ к файлам и меню Android в стиле Windows.
 
 ## Скачать
 
-- Windows (установщик, 97,5 МБ): [GREEk-Setup-1.3.0.exe](https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.0/GREEk-Setup-1.3.0.exe)
-- Windows (портативная версия, 89,8 МБ): [GREEk-1.3.0-portable.exe](https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.0/GREEk-1.3.0-portable.exe)
-- Android 7.0+ (APK, 85 КБ): [GREEk-1.3.0.apk](https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.0/GREEk-1.3.0.apk)
+- Windows (установщик, 97,5 МБ): [GREEk-Setup-1.3.2.exe](https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.2/GREEk-Setup-1.3.2.exe)
+- Windows (портативная версия, 89,8 МБ): [GREEk-1.3.2-portable.exe](https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.2/GREEk-1.3.2-portable.exe)
+- Android 7.0+ (APK, 86 КБ): [GREEk-1.3.2.apk](https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.2/GREEk-1.3.2.apk)
 
 ## Контрольные суммы SHA-256
 
 ```
-36b37f2cd4d37c0286c6cdc9a88c7eecd90b13e4b6436b37b667d2a3ae5bf31c  GREEk-Setup-1.3.0.exe
-c1848028285d2fdcff4068cd3cb1531d87ea636fb15a1abaeae907a40a1eacae  GREEk-1.3.0-portable.exe
-a48f900eab42eb4e54eb38eb5ec4ed95041c7eec0da145455c521b27ed626440  GREEk-1.3.0.apk
+beff118e22d3cbf0e45813fbf6dc756db537fd574953c56f5c9e1e23d30a6510  GREEk-Setup-1.3.2.exe
+0d569d6d2743f2f5432ec296c7db68505467bbb3ff587a50141d4cecbdd648ed  GREEk-1.3.2-portable.exe
+8632e86078540f7985d22201e46aa035c8ce310684b455dd5eb1a0f84fb68828  GREEk-1.3.2.apk
 ```
 
 GX-режим — собственная реализация в духе Opera GX; проект не связан с Opera Norway AS.

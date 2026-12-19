@@ -3,29 +3,29 @@
 
   const RELEASES = {
     win: {
-      file: 'GREEk-Setup-1.3.0.exe',
-      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.0/GREEk-Setup-1.3.0.exe',
+      file: 'GREEk-Setup-1.3.2.exe',
+      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.2/GREEk-Setup-1.3.2.exe',
       kind: 'Установщик',
       label: 'Скачать для Windows',
       size: '97,5 МБ',
       platform: 'Windows 10/11 x64',
-      sha: '36b37f2cd4d37c0286c6cdc9a88c7eecd90b13e4b6436b37b667d2a3ae5bf31c',
+      sha: 'beff118e22d3cbf0e45813fbf6dc756db537fd574953c56f5c9e1e23d30a6510',
       alt: [
-        { label: 'Портативная версия', file: 'GREEk-1.3.0-portable.exe', size: '89,8 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.0/GREEk-1.3.0-portable.exe' },
-        { label: 'APK для Android', file: 'GREEk-1.3.0.apk', size: '85 КБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.0/GREEk-1.3.0.apk' }
+        { label: 'Портативная версия', file: 'GREEk-1.3.2-portable.exe', size: '89,8 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.2/GREEk-1.3.2-portable.exe' },
+        { label: 'APK для Android', file: 'GREEk-1.3.2.apk', size: '86 КБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.2/GREEk-1.3.2.apk' }
       ]
     },
     android: {
-      file: 'GREEk-1.3.0.apk',
-      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.0/GREEk-1.3.0.apk',
+      file: 'GREEk-1.3.2.apk',
+      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.2/GREEk-1.3.2.apk',
       kind: 'APK-файл',
       label: 'Скачать APK для Android',
-      size: '85 КБ',
+      size: '86 КБ',
       platform: 'Android 7.0+',
-      sha: 'a48f900eab42eb4e54eb38eb5ec4ed95041c7eec0da145455c521b27ed626440',
+      sha: '8632e86078540f7985d22201e46aa035c8ce310684b455dd5eb1a0f84fb68828',
       alt: [
-        { label: 'Установщик для Windows', file: 'GREEk-Setup-1.3.0.exe', size: '97,5 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.0/GREEk-Setup-1.3.0.exe' },
-        { label: 'Портативная версия', file: 'GREEk-1.3.0-portable.exe', size: '89,8 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.0/GREEk-1.3.0-portable.exe' }
+        { label: 'Установщик для Windows', file: 'GREEk-Setup-1.3.2.exe', size: '97,5 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.2/GREEk-Setup-1.3.2.exe' },
+        { label: 'Портативная версия', file: 'GREEk-1.3.2-portable.exe', size: '89,8 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.2/GREEk-1.3.2-portable.exe' }
       ]
     }
   };
