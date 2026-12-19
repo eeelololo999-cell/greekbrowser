@@ -3,29 +3,29 @@
 
   const RELEASES = {
     win: {
-      file: 'GREEk-Setup-1.0.0.exe',
-      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-Setup-1.0.0.exe',
+      file: 'GREEk-Setup-1.1.0.exe',
+      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-Setup-1.1.0.exe',
       kind: 'Установщик',
       label: 'Скачать для Windows',
-      size: '97,4 МБ',
+      size: '97,5 МБ',
       platform: 'Windows 10/11 x64',
-      sha: '6d02a1fd8f7f4dc717b5c89c845eb47d09727aac0162d9a14522f4f68b46f6a7',
+      sha: '7f183cb5aacf4033ffb40abe1768c83c7851b2b800b60c4ec7d702bf8ad3fe06',
       alt: [
-        { label: 'Портативная версия', file: 'GREEk-1.0.0-portable.exe', size: '89,6 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-1.0.0-portable.exe' },
-        { label: 'APK для Android', file: 'GREEk-1.0.0.apk', size: '68 КБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-1.0.0.apk' }
+        { label: 'Портативная версия', file: 'GREEk-1.1.0-portable.exe', size: '89,7 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-1.1.0-portable.exe' },
+        { label: 'APK для Android', file: 'GREEk-1.1.0.apk', size: '76 КБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-1.1.0.apk' }
       ]
     },
     android: {
-      file: 'GREEk-1.0.0.apk',
-      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-1.0.0.apk',
+      file: 'GREEk-1.1.0.apk',
+      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-1.1.0.apk',
       kind: 'APK-файл',
       label: 'Скачать APK для Android',
-      size: '68 КБ',
+      size: '76 КБ',
       platform: 'Android 7.0+',
-      sha: '021ea60e3302b16103b902f08a550a748bbe15f429f36114308546ffa45ebbd9',
+      sha: 'f9be55bf5f9bf2efe54a777afc58178859feeb57174283512e5f46852e3a535b',
       alt: [
-        { label: 'Установщик для Windows', file: 'GREEk-Setup-1.0.0.exe', size: '97,4 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-Setup-1.0.0.exe' },
-        { label: 'Портативная версия', file: 'GREEk-1.0.0-portable.exe', size: '89,6 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-1.0.0-portable.exe' }
+        { label: 'Установщик для Windows', file: 'GREEk-Setup-1.1.0.exe', size: '97,5 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-Setup-1.1.0.exe' },
+        { label: 'Портативная версия', file: 'GREEk-1.1.0-portable.exe', size: '89,7 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-1.1.0-portable.exe' }
       ]
     }
   };
@@ -70,6 +70,14 @@
       title: 'Настройки GX-режима',
       desc: 'GX-режим, турбо-режим, спящие вкладки и реальные показатели памяти, CPU и FPS интерфейса — всё на одном экране.',
       alt: 'Раздел GX-режима в настройках GREEk: переключатели режимов и карточки с показателями RAM, CPU, FPS и памяти приложения.'
+    },
+    {
+      src: 'assets/screens/passwords.png',
+      thumb: 'assets/thumbs/passwords.jpg',
+      bar: 'GREEk — настройки, пароли',
+      title: 'Автосохранение паролей',
+      desc: 'GREEk сам запоминает логины и пароли при входе на сайты и подставляет их при следующем визите. Пароли зашифрованы средствами системы и хранятся только на вашем компьютере.',
+      alt: 'Раздел паролей в настройках GREEk: переключатели автосохранения и автозаполнения, список сохранённых паролей и кнопка удаления.'
     },
     {
       src: 'assets/screens/wallpaper.png',

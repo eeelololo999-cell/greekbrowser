@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>GREEk — скачать браузер на Chromium для Windows и Android</title>
-  <meta name="description" content="GREEk — кастомный браузер на движке Chromium с GX-режимом для геймеров. 20 тем, свои обои, поисковики DuckDuckGo, Яндекс и Google. Скачайте установщик для Windows или APK для Android.">
+  <meta name="description" content="GREEk — кастомный браузер на движке Chromium с GX-режимом для геймеров. 20 тем, свои обои, автосохранение паролей, доступ к файлам и фото, поисковики DuckDuckGo, Яндекс и Google. Скачайте установщик для Windows или APK для Android.">
   <meta name="theme-color" content="#050806">
   <meta property="og:type" content="website">
   <meta property="og:title" content="GREEk — браузер на Chromium с GX-режимом">
-  <meta property="og:description" content="Скачайте установщик GREEk для Windows 10/11 или APK для Android 7.0+. 20 тем, свои обои, три поисковика и игровой GX-режим.">
+  <meta property="og:description" content="Скачайте установщик GREEk для Windows 10/11 или APK для Android 7.0+. 20 тем, свои обои, автосохранение паролей, файлы и фото, три поисковика и игровой GX-режим.">
   <meta property="og:image" content="assets/og-cover.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="assets/icon-64.png">
@@ -33,6 +33,8 @@
     <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="4"/><path d="M10.5 12.5 20 3M16 7l3 3M13 10l2 2"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
   </svg>
 
   <div class="bg-fx" aria-hidden="true"></div>
@@ -67,11 +69,11 @@
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <p class="hero-meta">
-            <span class="version-pill">Версия 1.0.0</span>
+            <span class="version-pill">Версия 1.1.0</span>
             <span>Chromium 142 · Electron 39 · сборка 19.12.2026</span>
           </p>
           <h1 id="hero-title">Твой браузер.<br><span class="grad-text">Твои правила.</span></h1>
-          <p class="lead">GREEk — кастомный браузер на движке Chromium с игровым GX-режимом. 20 тем, свои фото вместо обоев, поисковики DuckDuckGo, Яндекс и Google. Выберите платформу и заберите установщик.</p>
+          <p class="lead">GREEk — кастомный браузер на движке Chromium с игровым GX-режимом. 20 тем, свои фото вместо обоев, автосохранение паролей, доступ к файлам и фотографиям с компьютера, поисковики DuckDuckGo, Яндекс и Google. Выберите платформу и заберите установщик.</p>
 
           <div class="os-switch" role="group" aria-label="Выбор платформы">
             <button class="os-btn" id="os-win" type="button" data-os="win" aria-pressed="true">
@@ -85,32 +87,32 @@
           <div class="dl-console" id="dl-console" data-os="win" aria-live="polite">
             <div class="console-head">
               <span class="console-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span class="console-file mono" id="dl-file">GREEk-Setup-1.0.0.exe</span>
+              <span class="console-file mono" id="dl-file">GREEk-Setup-1.1.0.exe</span>
               <span class="console-kind" id="dl-kind">Установщик</span>
             </div>
 
-            <a class="btn btn-primary btn-download" id="dl-primary" href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-Setup-1.0.0.exe" download="GREEk-Setup-1.0.0.exe">
+            <a class="btn btn-primary btn-download" id="dl-primary" href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-Setup-1.1.0.exe" download="GREEk-Setup-1.1.0.exe">
               <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>
               <span id="dl-primary-label">Скачать для Windows</span>
             </a>
 
             <dl class="dl-facts">
-              <div><dt>Размер</dt><dd id="dl-size">97,4 МБ</dd></div>
+              <div><dt>Размер</dt><dd id="dl-size">97,5 МБ</dd></div>
               <div><dt>Платформа</dt><dd id="dl-platform">Windows 10/11 x64</dd></div>
-              <div><dt>Версия</dt><dd>1.0.0</dd></div>
+              <div><dt>Версия</dt><dd>1.1.0</dd></div>
             </dl>
 
             <div class="sha-row">
               <span class="sha-label">SHA-256</span>
-              <code class="sha-code" id="dl-sha" title="Контрольная сумма SHA-256">6d02a1fd8f7f4dc717b5c89c845eb47d09727aac0162d9a14522f4f68b46f6a7</code>
-              <button class="copy-btn" id="dl-copy" type="button" data-copy="6d02a1fd8f7f4dc717b5c89c845eb47d09727aac0162d9a14522f4f68b46f6a7" aria-label="Скопировать SHA-256 файла GREEk-Setup-1.0.0.exe">
+              <code class="sha-code" id="dl-sha" title="Контрольная сумма SHA-256">7f183cb5aacf4033ffb40abe1768c83c7851b2b800b60c4ec7d702bf8ad3fe06</code>
+              <button class="copy-btn" id="dl-copy" type="button" data-copy="7f183cb5aacf4033ffb40abe1768c83c7851b2b800b60c4ec7d702bf8ad3fe06" aria-label="Скопировать SHA-256 файла GREEk-Setup-1.1.0.exe">
                 <svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Копировать</span>
               </button>
             </div>
 
             <div class="dl-alt" id="dl-alt">
-              <a class="alt-link" href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-1.0.0-portable.exe" download="GREEk-1.0.0-portable.exe"><span>Портативная версия</span><span class="alt-meta mono">GREEk-1.0.0-portable.exe · 89,6 МБ</span></a>
-              <a class="alt-link" href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-1.0.0.apk" download="GREEk-1.0.0.apk"><span>APK для Android</span><span class="alt-meta mono">GREEk-1.0.0.apk · 68 КБ</span></a>
+              <a class="alt-link" href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-1.1.0-portable.exe" download="GREEk-1.1.0-portable.exe"><span>Портативная версия</span><span class="alt-meta mono">GREEk-1.1.0-portable.exe · 89,7 МБ</span></a>
+              <a class="alt-link" href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-1.1.0.apk" download="GREEk-1.1.0.apk"><span>APK для Android</span><span class="alt-meta mono">GREEk-1.1.0.apk · 76 КБ</span></a>
             </div>
           </div>
         </div>
@@ -131,8 +133,8 @@
 
       <div class="gx-tape" aria-hidden="true">
         <div class="gx-tape-track">
-          <span>GREEk GX // GAMER MODE</span><span>20 тем</span><span>DuckDuckGo · Яндекс · Google</span><span>свои обои</span><span>турбо-режим</span><span>спящие вкладки</span><span>RAM · CPU · FPS</span>
-          <span>GREEk GX // GAMER MODE</span><span>20 тем</span><span>DuckDuckGo · Яндекс · Google</span><span>свои обои</span><span>турбо-режим</span><span>спящие вкладки</span><span>RAM · CPU · FPS</span>
+          <span>GREEk GX // GAMER MODE</span><span>20 тем</span><span>DuckDuckGo · Яндекс · Google</span><span>свои обои</span><span>автосохранение паролей</span><span>файлы и фото</span><span>турбо-режим</span><span>RAM · CPU · FPS</span>
+          <span>GREEk GX // GAMER MODE</span><span>20 тем</span><span>DuckDuckGo · Яндекс · Google</span><span>свои обои</span><span>автосохранение паролей</span><span>файлы и фото</span><span>турбо-режим</span><span>RAM · CPU · FPS</span>
         </div>
       </div>
     </section>
@@ -153,17 +155,17 @@
             </div>
             <h3>GREEk для Windows</h3>
             <p class="card-desc">Полноценный установщик: выбор папки, ярлык на рабочем столе и в меню «Пуск», деинсталлятор. Внутри — Electron 39.8.10 с Chromium 142.0.7444.265.</p>
-            <p class="file-line mono">GREEk-Setup-1.0.0.exe <span>·</span> 97,4 МБ</p>
+            <p class="file-line mono">GREEk-Setup-1.1.0.exe <span>·</span> 97,5 МБ</p>
             <div class="card-actions">
-              <a class="btn btn-primary" href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-Setup-1.0.0.exe" download="GREEk-Setup-1.0.0.exe">
+              <a class="btn btn-primary" href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-Setup-1.1.0.exe" download="GREEk-Setup-1.1.0.exe">
                 <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>Скачать установщик .exe
               </a>
             </div>
             <details class="hash-details">
               <summary>SHA-256 файла</summary>
               <div class="hash-row">
-                <code>6d02a1fd8f7f4dc717b5c89c845eb47d09727aac0162d9a14522f4f68b46f6a7</code>
-                <button class="copy-btn" type="button" data-copy="6d02a1fd8f7f4dc717b5c89c845eb47d09727aac0162d9a14522f4f68b46f6a7" aria-label="Скопировать SHA-256 установщика GREEk-Setup-1.0.0.exe"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Копировать</span></button>
+                <code>7f183cb5aacf4033ffb40abe1768c83c7851b2b800b60c4ec7d702bf8ad3fe06</code>
+                <button class="copy-btn" type="button" data-copy="7f183cb5aacf4033ffb40abe1768c83c7851b2b800b60c4ec7d702bf8ad3fe06" aria-label="Скопировать SHA-256 установщика GREEk-Setup-1.1.0.exe"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Копировать</span></button>
               </div>
             </details>
           </article>
@@ -174,17 +176,17 @@
             </div>
             <h3>Портативная версия</h3>
             <p class="card-desc">Один exe-файл: запускается двойным кликом, ничего не устанавливает в систему и не создаёт ярлыков.</p>
-            <p class="file-line mono">GREEk-1.0.0-portable.exe <span>·</span> 89,6 МБ</p>
+            <p class="file-line mono">GREEk-1.1.0-portable.exe <span>·</span> 89,7 МБ</p>
             <div class="card-actions">
-              <a class="btn btn-ghost" href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-1.0.0-portable.exe" download="GREEk-1.0.0-portable.exe">
+              <a class="btn btn-ghost" href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-1.1.0-portable.exe" download="GREEk-1.1.0-portable.exe">
                 <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>Скачать portable .exe
               </a>
             </div>
             <details class="hash-details">
               <summary>SHA-256 файла</summary>
               <div class="hash-row">
-                <code>f8161c12cf289fdbb437561574a585d20060c0661800b244f4f244f4515bf5f4</code>
-                <button class="copy-btn" type="button" data-copy="f8161c12cf289fdbb437561574a585d20060c0661800b244f4f244f4515bf5f4" aria-label="Скопировать SHA-256 портативной версии GREEk-1.0.0-portable.exe"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Копировать</span></button>
+                <code>266ef69538f0dc6ef0d2cd88128666359f87082cd1a8ad0eb7bac4c9ecfc7250</code>
+                <button class="copy-btn" type="button" data-copy="266ef69538f0dc6ef0d2cd88128666359f87082cd1a8ad0eb7bac4c9ecfc7250" aria-label="Скопировать SHA-256 портативной версии GREEk-1.1.0-portable.exe"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Копировать</span></button>
               </div>
             </details>
           </article>
@@ -195,17 +197,17 @@
             </div>
             <h3>GREEk для Android</h3>
             <p class="card-desc">APK с теми же 20 темами, поисковиками, обоями и GX-режимом. Страницы рендерит системный Android WebView (Chromium).</p>
-            <p class="file-line mono">GREEk-1.0.0.apk <span>·</span> 68 КБ</p>
+            <p class="file-line mono">GREEk-1.1.0.apk <span>·</span> 76 КБ</p>
             <div class="card-actions">
-              <a class="btn btn-ghost" href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-1.0.0.apk" download="GREEk-1.0.0.apk">
+              <a class="btn btn-ghost" href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-1.1.0.apk" download="GREEk-1.1.0.apk">
                 <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>Скачать .apk
               </a>
             </div>
             <details class="hash-details">
               <summary>SHA-256 файла</summary>
               <div class="hash-row">
-                <code>021ea60e3302b16103b902f08a550a748bbe15f429f36114308546ffa45ebbd9</code>
-                <button class="copy-btn" type="button" data-copy="021ea60e3302b16103b902f08a550a748bbe15f429f36114308546ffa45ebbd9" aria-label="Скопировать SHA-256 файла GREEk-1.0.0.apk"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Копировать</span></button>
+                <code>f9be55bf5f9bf2efe54a777afc58178859feeb57174283512e5f46852e3a535b</code>
+                <button class="copy-btn" type="button" data-copy="f9be55bf5f9bf2efe54a777afc58178859feeb57174283512e5f46852e3a535b" aria-label="Скопировать SHA-256 файла GREEk-1.1.0.apk"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Копировать</span></button>
               </div>
             </details>
           </article>
@@ -220,7 +222,7 @@
         <header class="sec-head">
           <span class="sec-num" aria-hidden="true">02</span>
           <h2 id="features-title">Что внутри</h2>
-          <p>Повседневный браузер и игровая обвязка в одном окне. Настройки, история, закладки и обои хранятся локально на устройстве.</p>
+          <p>Повседневный браузер и игровая обвязка в одном окне. Настройки, история, закладки, пароли и обои хранятся локально на устройстве.</p>
         </header>
 
         <ul class="features">
@@ -266,6 +268,20 @@
               <p>Турбо отключает свечение, размытие и анимации интерфейса. Неактивные вкладки через 1–30 минут выгружаются из памяти и восстанавливаются при возврате — кроме вкладок с играющим звуком.</p>
             </div>
           </li>
+          <li class="feat">
+            <span class="feat-ico" aria-hidden="true"><svg class="ico"><use href="#i-key"/></svg></span>
+            <div>
+              <h3>Автосохранение паролей</h3>
+              <p>Войдите на сайт — GREEk сам запомнит логин и пароль и подставит их при следующем входе, без всплывающих вопросов. Пароли шифруются средствами системы (DPAPI в Windows, Keychain в macOS, libsecret в Linux), а на Android — ключом Android Keystore. Автосохранение и автозаполнение можно выключить, а сохранённые записи — посмотреть, скопировать или удалить в панели с ключом.</p>
+            </div>
+          </li>
+          <li class="feat">
+            <span class="feat-ico" aria-hidden="true"><svg class="ico"><use href="#i-folder"/></svg></span>
+            <div>
+              <h3>Файлы и фото с устройства</h3>
+              <p>Панель «Файлы и фото» показывает миниатюры изображений из папки «Изображения» и недавние файлы из «Загрузок», «Документов» и рабочего стола — их можно открыть во вкладке или показать в папке. На сайтах работают кнопки загрузки файлов и фото, а перетаскивание файла в окно открывает его в новой вкладке. В Android-версии доступен выбор файлов и фото через системный диалог.</p>
+            </div>
+          </li>
         </ul>
       </div>
     </section>
@@ -289,7 +305,7 @@
 
           <div class="gallery-side">
             <div class="gallery-caption" aria-live="polite">
-              <span class="gallery-count mono" id="gallery-count">01 / 06</span>
+              <span class="gallery-count mono" id="gallery-count">01 / 07</span>
               <h3 id="gallery-title">Старт в GX-режиме</h3>
               <p id="gallery-desc">Боковая панель, неоновая оболочка, игровой уголок GX Corner и живые показатели RAM, CPU и FPS — всё на стартовой странице.</p>
             </div>
@@ -322,7 +338,7 @@
               <span class="step-n" aria-hidden="true">1</span>
               <div>
                 <h3>Скачайте установщик</h3>
-                <p>Нажмите «Скачать установщик .exe» выше. Файл <code>GREEk-Setup-1.0.0.exe</code> размером 97,4 МБ сохранится в папку «Загрузки».</p>
+                <p>Нажмите «Скачать установщик .exe» выше. Файл <code>GREEk-Setup-1.1.0.exe</code> размером 97,5 МБ сохранится в папку «Загрузки».</p>
               </div>
             </li>
             <li>
@@ -343,7 +359,7 @@
               <span class="step-n" aria-hidden="true">4</span>
               <div>
                 <h3>Запустите GREEk</h3>
-                <p>На стартовой странице выберите поисковик, тему и обои. Если не хочется ничего устанавливать, скачайте <a href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-1.0.0-portable.exe" download="GREEk-1.0.0-portable.exe">GREEk-1.0.0-portable.exe</a> — он запускается двойным кликом.</p>
+                <p>На стартовой странице выберите поисковик, тему и обои. Если не хочется ничего устанавливать, скачайте <a href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-1.1.0-portable.exe" download="GREEk-1.1.0-portable.exe">GREEk-1.1.0-portable.exe</a> — он запускается двойным кликом.</p>
               </div>
             </li>
           </ol>
@@ -364,7 +380,7 @@
               <span class="step-n" aria-hidden="true">1</span>
               <div>
                 <h3>Скачайте APK</h3>
-                <p>Файл <code>GREEk-1.0.0.apk</code> весит 68 КБ. Удобнее всего открыть этот сайт на телефоне — или скачайте APK на компьютер и перекиньте на устройство.</p>
+                <p>Файл <code>GREEk-1.1.0.apk</code> весит 76 КБ. Удобнее всего открыть этот сайт на телефоне — или скачайте APK на компьютер и перекиньте на устройство.</p>
               </div>
             </li>
             <li>
@@ -389,7 +405,7 @@
               <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Системный Android WebView (Chromium)</li>
               <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Около 1 МБ на диске и доступ в интернет для сайтов</li>
             </ul>
-            <p class="note-small">APK подписан release-ключом (схема v2), пакет <code>com.greek.browser</code>, версия 1.0.0. Разрешения: только интернет и состояние сети.</p>
+            <p class="note-small">APK подписан release-ключом (схема v2), пакет <code>com.greek.browser</code>, версия 1.1.0. Разрешения: только интернет и состояние сети.</p>
           </aside>
         </div>
       </div>
@@ -431,19 +447,25 @@
           <div class="faq-item">
             <h3 class="faq-h"><button class="faq-q" type="button" id="faq-q5" aria-expanded="false" aria-controls="faq-a5"><span>Где хранятся история, обои и настройки?</span><svg class="ico faq-ico" aria-hidden="true"><use href="#i-plus"/></svg></button></h3>
             <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5" hidden>
-              <p>Только на вашем устройстве. В Windows — в папке данных приложения <code>%APPDATA%\GREEk</code>, включая загруженные обои. На Android — во внутреннем хранилище приложения и в изображении, выбранном через системный выбор файлов. Сам сайт-установщик ничего никуда не отправляет.</p>
+              <p>Только на вашем устройстве. В Windows — в папке данных приложения <code>%APPDATA%\GREEk</code>, включая загруженные обои и сохранённые пароли. На Android — во внутреннем хранилище приложения и в изображении, выбранном через системный выбор файлов. Сам сайт-установщик ничего никуда не отправляет.</p>
             </div>
           </div>
           <div class="faq-item">
             <h3 class="faq-h"><button class="faq-q" type="button" id="faq-q6" aria-expanded="false" aria-controls="faq-a6"><span>Почему APK такой маленький?</span><svg class="ico faq-ico" aria-hidden="true"><use href="#i-plus"/></svg></button></h3>
             <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6" hidden>
-              <p>Он не несёт с собой копию Chromium: интерфейс и логика занимают около 70 КБ, а страницы рендерит системный Android WebView, который уже есть на устройстве. Поэтому APK ставится мгновенно, но на старых прошивках с устаревшим WebView сайты могут отображаться хуже — обновите WebView в Google Play.</p>
+              <p>Он не несёт с собой копию Chromium: интерфейс и логика занимают около 76 КБ, а страницы рендерит системный Android WebView, который уже есть на устройстве. Поэтому APK ставится мгновенно, но на старых прошивках с устаревшим WebView сайты могут отображаться хуже — обновите WebView в Google Play.</p>
             </div>
           </div>
           <div class="faq-item">
             <h3 class="faq-h"><button class="faq-q" type="button" id="faq-q7" aria-expanded="false" aria-controls="faq-a7"><span>Как проверить скачанный файл?</span><svg class="ico faq-ico" aria-hidden="true"><use href="#i-plus"/></svg></button></h3>
             <div class="faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7" hidden>
-              <p>В разделе «Установщики» у каждого файла указан SHA-256. В Windows откройте командную строку и выполните <code>certutil -hashfile GREEk-Setup-1.0.0.exe SHA256</code> — вывод должен совпасть с суммой на странице. Для APK подойдёт любой файловый менеджер с подсчётом хешей.</p>
+              <p>В разделе «Установщики» у каждого файла указан SHA-256. В Windows откройте командную строку и выполните <code>certutil -hashfile GREEk-Setup-1.1.0.exe SHA256</code> — вывод должен совпасть с суммой на странице. Для APK подойдёт любой файловый менеджер с подсчётом хешей.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-h"><button class="faq-q" type="button" id="faq-q8" aria-expanded="false" aria-controls="faq-a8"><span>Безопасно ли автосохранение паролей?</span><svg class="ico faq-ico" aria-hidden="true"><use href="#i-plus"/></svg></button></h3>
+            <div class="faq-a" id="faq-a8" role="region" aria-labelledby="faq-q8" hidden>
+              <p>Пароли сохраняются только локально и в зашифрованном виде: в Windows — шифрованием DPAPI, в macOS — через Keychain, в Linux — через libsecret, на Android — ключом Android Keystore. Автозаполнение срабатывает только на том же сайте, где пароль был сохранён. Автосохранение и автозаполнение отключаются в настройках, а все записи можно удалить одной кнопкой в разделе «Пароли».</p>
             </div>
           </div>
         </div>
@@ -459,7 +481,7 @@
           <span class="brand-word">GREE<span class="brand-k">k</span></span>
           <span class="brand-gx">GX</span>
         </a>
-        <p>Кастомный браузер на Chromium с GX-режимом для геймеров. Версия 1.0.0 · сборка 19.12.2026.</p>
+        <p>Кастомный браузер на Chromium с GX-режимом для геймеров. Версия 1.1.0 · сборка 19.12.2026.</p>
         <p class="footer-mono mono">Chromium 142.0.7444.265 · Electron 39.8.10</p>
       </div>
       <nav class="footer-col" aria-label="Разделы страницы">
@@ -472,9 +494,9 @@
       </nav>
       <div class="footer-col">
         <h3>Файлы</h3>
-        <a href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-Setup-1.0.0.exe" download="GREEk-Setup-1.0.0.exe">GREEk-Setup-1.0.0.exe · 97,4 МБ</a>
-        <a href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-1.0.0-portable.exe" download="GREEk-1.0.0-portable.exe">GREEk-1.0.0-portable.exe · 89,6 МБ</a>
-        <a href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.0.0/GREEk-1.0.0.apk" download="GREEk-1.0.0.apk">GREEk-1.0.0.apk · 68 КБ</a>
+        <a href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-Setup-1.1.0.exe" download="GREEk-Setup-1.1.0.exe">GREEk-Setup-1.1.0.exe · 97,5 МБ</a>
+        <a href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-1.1.0-portable.exe" download="GREEk-1.1.0-portable.exe">GREEk-1.1.0-portable.exe · 89,7 МБ</a>
+        <a href="https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-1.1.0.apk" download="GREEk-1.1.0.apk">GREEk-1.1.0.apk · 76 КБ</a>
       </div>
     </div>
     <div class="wrap footer-bottom">
