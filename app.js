@@ -3,29 +3,29 @@
 
   const RELEASES = {
     win: {
-      file: 'GREEk-Setup-1.1.0.exe',
-      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-Setup-1.1.0.exe',
+      file: 'GREEk-Setup-1.2.0.exe',
+      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.2.0/GREEk-Setup-1.2.0.exe',
       kind: 'Установщик',
       label: 'Скачать для Windows',
       size: '97,5 МБ',
       platform: 'Windows 10/11 x64',
-      sha: '7f183cb5aacf4033ffb40abe1768c83c7851b2b800b60c4ec7d702bf8ad3fe06',
+      sha: 'c255e426089f0d7bada82541db6346050e770b0e57d57269e78d0807ad9ae566',
       alt: [
-        { label: 'Портативная версия', file: 'GREEk-1.1.0-portable.exe', size: '89,7 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-1.1.0-portable.exe' },
-        { label: 'APK для Android', file: 'GREEk-1.1.0.apk', size: '76 КБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-1.1.0.apk' }
+        { label: 'Портативная версия', file: 'GREEk-1.2.0-portable.exe', size: '89,8 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.2.0/GREEk-1.2.0-portable.exe' },
+        { label: 'APK для Android', file: 'GREEk-1.2.0.apk', size: '80 КБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.2.0/GREEk-1.2.0.apk' }
       ]
     },
     android: {
-      file: 'GREEk-1.1.0.apk',
-      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-1.1.0.apk',
+      file: 'GREEk-1.2.0.apk',
+      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.2.0/GREEk-1.2.0.apk',
       kind: 'APK-файл',
       label: 'Скачать APK для Android',
-      size: '76 КБ',
+      size: '80 КБ',
       platform: 'Android 7.0+',
-      sha: 'f9be55bf5f9bf2efe54a777afc58178859feeb57174283512e5f46852e3a535b',
+      sha: 'cda5d328c191b5023c19e93dafa66fc725895b921392fc817dc95f20a546428a',
       alt: [
-        { label: 'Установщик для Windows', file: 'GREEk-Setup-1.1.0.exe', size: '97,5 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-Setup-1.1.0.exe' },
-        { label: 'Портативная версия', file: 'GREEk-1.1.0-portable.exe', size: '89,7 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.1.0/GREEk-1.1.0-portable.exe' }
+        { label: 'Установщик для Windows', file: 'GREEk-Setup-1.2.0.exe', size: '97,5 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.2.0/GREEk-Setup-1.2.0.exe' },
+        { label: 'Портативная версия', file: 'GREEk-1.2.0-portable.exe', size: '89,8 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.2.0/GREEk-1.2.0-portable.exe' }
       ]
     }
   };
@@ -51,9 +51,9 @@
       src: 'assets/screens/themes.png',
       thumb: 'assets/thumbs/themes.jpg',
       bar: 'GREEk — настройки, темы',
-      title: '20 встроенных тем',
-      desc: 'От GREEk Neon и GX Red до светлых Frost Light и Paper Light. Тема применяется мгновенно и меняет палитру всего интерфейса.',
-      alt: 'Окно настроек GREEk с сеткой из 20 карточек тем: неоновые, тёмные и светлые.'
+      title: '25 встроенных тем',
+      desc: 'От GREEk Neon и GX Red до светлых Frost Light и Paper Light, а также пять новогодних тем: «Новогодняя ночь», «Ёлка в огнях», «Морозный иней», «Мандарины и снег» и «Снежное утро». Тема применяется мгновенно.',
+      alt: 'Окно настроек GREEk с сеткой из 25 карточек тем: неоновые, тёмные, светлые и новогодние.'
     },
     {
       src: 'assets/screens/cyberpunk.png',
@@ -86,6 +86,46 @@
       title: 'Свои фото как обои',
       desc: 'Загрузите изображение, подберите размытие и затемнение — обои появятся на стартовой странице и, по желанию, на панелях браузера.',
       alt: 'Раздел обоев в настройках GREEk: превью загруженного изображения, ползунки размытия и затемнения, кнопка загрузки фото.'
+    },
+    {
+      src: 'assets/screens/ny-snow.png',
+      thumb: 'assets/thumbs/ny-snow.jpg',
+      bar: 'GREEk — обои «Снегопад»',
+      title: 'Анимированные обои: Снегопад',
+      desc: 'Зимняя ночь с домиком и огоньком в окне, звёздами и падающим снегом. Сцена рисуется прямо в браузере и не требует интернета.',
+      alt: 'Стартовая страница GREEk с анимированными обоями «Снегопад»: зимняя ночь, домик с тёплым окном, ёлки и падающий снег.'
+    },
+    {
+      src: 'assets/screens/ny-garland.png',
+      thumb: 'assets/thumbs/ny-garland.jpg',
+      bar: 'GREEk — обои «Гирлянда»',
+      title: 'Анимированные обои: Гирлянда',
+      desc: 'Несколько гирлянд с бегущими цветными огоньками на тёмном фоне — праздничное настроение на каждой новой вкладке.',
+      alt: 'Стартовая страница GREEk с анимированными обоями «Гирлянда»: разноцветные лампочки на провисающих проводах.'
+    },
+    {
+      src: 'assets/screens/ny-aurora.png',
+      thumb: 'assets/thumbs/ny-aurora.jpg',
+      bar: 'GREEk — обои «Северное сияние»',
+      title: 'Анимированные обои: Северное сияние',
+      desc: 'Переливающиеся ленты сияния над заснеженными горами, звёздное небо и лёгкий снег — в прохладной морозной палитре.',
+      alt: 'Стартовая страница GREEk с анимированными обоями «Северное сияние»: зелёные и фиолетовые волны над горами.'
+    },
+    {
+      src: 'assets/screens/ny-tree.png',
+      thumb: 'assets/thumbs/ny-tree.jpg',
+      bar: 'GREEk — обои «Ёлочка»',
+      title: 'Анимированные обои: Ёлочка',
+      desc: 'Украшенная ёлка с мерцающими огоньками и звездой, домик с дымком из трубы и снегопад — в светлой новогодней теме «Снежное утро».',
+      alt: 'Стартовая страница GREEk в светлой теме «Снежное утро» с анимированными обоями «Ёлочка»: ёлка с гирляндой, домик и снегопад.'
+    },
+    {
+      src: 'assets/screens/scenes.png',
+      thumb: 'assets/thumbs/scenes.jpg',
+      bar: 'GREEk — настройки, анимированные обои',
+      title: 'Выбор новогодних обоев',
+      desc: 'В настройках обоев — карточки пяти анимированных сцен: «Снегопад», «Гирлянда», «Салют», «Северное сияние» и «Ёлочка». Клик включает сцену, повторный клик — выключает.',
+      alt: 'Раздел обоев в настройках GREEk с сеткой из пяти карточек новогодних анимированных обоев.'
     }
   ];
 
