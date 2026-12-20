@@ -3,29 +3,29 @@
 
   const RELEASES = {
     win: {
-      file: 'GREEk-Setup-1.3.2.exe',
-      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.2/GREEk-Setup-1.3.2.exe',
+      file: 'GREEk-Setup-1.3.3.exe',
+      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.3/GREEk-Setup-1.3.3.exe',
       kind: 'Установщик',
       label: 'Скачать для Windows',
-      size: '97,5 МБ',
+      size: '99,9 МБ',
       platform: 'Windows 10/11 x64',
-      sha: 'beff118e22d3cbf0e45813fbf6dc756db537fd574953c56f5c9e1e23d30a6510',
+      sha: '7188f7aa02f9a21d65d1d5f1a5f3ef5fc19fa95f4c346adaedb78441e14e0ec7',
       alt: [
-        { label: 'Портативная версия', file: 'GREEk-1.3.2-portable.exe', size: '89,8 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.2/GREEk-1.3.2-portable.exe' },
-        { label: 'APK для Android', file: 'GREEk-1.3.2.apk', size: '86 КБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.2/GREEk-1.3.2.apk' }
+        { label: 'Портативная версия', file: 'GREEk-1.3.3-portable.exe', size: '91,6 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.3/GREEk-1.3.3-portable.exe' },
+        { label: 'APK для Android', file: 'GREEk-1.3.3.apk', size: '148 КБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.3/GREEk-1.3.3.apk' }
       ]
     },
     android: {
-      file: 'GREEk-1.3.2.apk',
-      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.2/GREEk-1.3.2.apk',
+      file: 'GREEk-1.3.3.apk',
+      href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.3/GREEk-1.3.3.apk',
       kind: 'APK-файл',
       label: 'Скачать APK для Android',
-      size: '86 КБ',
+      size: '148 КБ',
       platform: 'Android 7.0+',
-      sha: '8632e86078540f7985d22201e46aa035c8ce310684b455dd5eb1a0f84fb68828',
+      sha: 'abab6658f40e4c91adb0beb3578e4d1fb0bf6d76c0844ca27629c6b140833485',
       alt: [
-        { label: 'Установщик для Windows', file: 'GREEk-Setup-1.3.2.exe', size: '97,5 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.2/GREEk-Setup-1.3.2.exe' },
-        { label: 'Портативная версия', file: 'GREEk-1.3.2-portable.exe', size: '89,8 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.2/GREEk-1.3.2-portable.exe' }
+        { label: 'Установщик для Windows', file: 'GREEk-Setup-1.3.3.exe', size: '99,9 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.3/GREEk-Setup-1.3.3.exe' },
+        { label: 'Портативная версия', file: 'GREEk-1.3.3-portable.exe', size: '91,6 МБ', href: 'https://github.com/eeelololo999-cell/greekbrowser/releases/download/v1.3.3/GREEk-1.3.3-portable.exe' }
       ]
     }
   };
@@ -51,9 +51,9 @@
       src: 'assets/screens/themes.png',
       thumb: 'assets/thumbs/themes.jpg',
       bar: 'GREEk — настройки, темы',
-      title: '25 встроенных тем',
-      desc: 'От GREEk Neon и GX Red до светлых Frost Light и Paper Light, а также пять новогодних тем: «Новогодняя ночь», «Ёлка в огнях», «Морозный иней», «Мандарины и снег» и «Снежное утро». Тема применяется мгновенно.',
-      alt: 'Окно настроек GREEk с сеткой из 25 карточек тем: неоновые, тёмные, светлые и новогодние.'
+      title: '26 встроенных тем',
+      desc: 'От Liquid Glass, GREEk Neon и GX Red до светлых Frost Light и Paper Light, а также пять новогодних тем: «Новогодняя ночь», «Ёлка в огнях», «Морозный иней», «Мандарины и снег» и «Снежное утро». Тема применяется мгновенно.',
+      alt: 'Окно настроек GREEk с сеткой из 26 карточек тем: неоновые, тёмные, светлые и новогодние.'
     },
     {
       src: 'assets/screens/cyberpunk.png',
@@ -134,6 +134,14 @@
       title: 'Автозапуск и браузер по умолчанию',
       desc: 'В разделе «Система» два тумблера: автозапуск GREEk при входе в Windows и назначение браузером по умолчанию для ссылок http и https. Под ними — текущий статус. На Android меню и настройки оформлены так же, как в версии для Windows: вертикальная навигация слева и разделы справа.',
       alt: 'Раздел «Система» в настройках GREEk: тумблеры автозапуска при входе в Windows и браузера по умолчанию, статус внизу.'
+    },
+    {
+      src: 'assets/screens/liquid-glass.png',
+      thumb: 'assets/thumbs/liquid-glass.jpg',
+      bar: 'GREEk — тема Liquid Glass',
+      title: 'Тема Liquid Glass',
+      desc: 'Новая тема Liquid Glass: полупрозрачные стеклянные панели с размытием, мягкими бликами и голубым акцентом. Вместе с ней обновлена иконка браузера на всех платформах — стеклянная плитка с буквой G.',
+      alt: 'Настройки GREEk в теме Liquid Glass: полупрозрачные стеклянные карточки и голубые акценты.'
     }
   ];
 
